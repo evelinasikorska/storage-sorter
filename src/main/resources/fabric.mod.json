@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "storage_sorter",
+  "version": "0.1.5",
+  "name": "Storage Sorter",
+  "description": "Records containers you open and groups the recorded items for manual sorting.",
+  "environment": "client",
+  "icon": "assets/storage_sorter/icon.png",
+  "entrypoints": {
+    "client": ["io.evesrealm.storagesorter.StorageSorter"]
+  },
+  "mixins": ["storage_sorter.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.166.0",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}
